@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>Blog Palpites de Esportes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#" id="brandHome">palpite<em>.</em><small>Blog de esportes</small></a>
+    <nav class="topnav" id="topNav" aria-label="Categorias"></nav>
+    <label class="top-search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+      <input id="searchInput" type="search" placeholder="Buscar palpite, time, liga…" aria-label="Buscar no blog" />
+    </label>
+  </div>
+</header>
+
+<!-- Destaque em retícula no topo — mesma estrutura do Halftone Wordmark Footer -->
+<header class="hwf-root" id="hwfRoot">
+  <canvas id="hwfCanvas" aria-hidden="true"></canvas>
+  <span class="hwf-sr">palpites</span>
+  <span class="hwf-hint">Passe o mouse sobre a palavra ↓</span>
+</header>
+
+<main id="homeView">
+  <div class="wrap">
+    <section class="hero">
+      <h1>Palpites de esportes, <span>sem achismo.</span></h1>
+      <p class="lead">Análises de futebol, basquete, tênis, NFL, MMA e mais — com o raciocínio por trás de cada palpite: forma recente, confronto direto, desfalques e o que os números realmente dizem antes da bola rolar.</p>
+      <div class="hero-meta">
+        <span><b id="statPosts">9</b> análises publicadas</span>
+        <span><b id="statCats">5</b> categorias</span>
+        <span>Atualizado em <b id="statUpdated">10 de dezembro de 2026</b></span>
+      </div>
+    </section>
+  </div>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
+
+  <div class="wrap">
+    <div id="featuredSlot"></div>
+
+    <div class="filters" id="filters" role="group" aria-label="Filtrar por categoria"></div>
+    <p class="result-count" id="resultCount"></p>
+
+    <div class="layout">
+      <div>
+        <div class="grid" id="postGrid"></div>
+        <div class="empty" id="emptyState">
+          <strong>Nada por aqui</strong>
+          Nenhuma análise bate com essa busca. Tente outro time, liga ou modalidade.
+        </div>
+      </div>
+      <aside>
+        <section class="side-block">
+          <h4>Próximos jogos em análise</h4>
+          <div id="upcomingList"></div>
+        </section>
+        <section class="side-block">
+          <h4>Mais lidos da semana</h4>
+          <div id="rankList"></div>
+        </section>
+                <section class="notice">
+          <span class="age">18+</span>
+          <p><strong>Palpite nao e garantia.</strong> As analises deste blog sao opiniao editorial baseada em estatisticas e contexto. Esporte tem imprevisto. Leia pelo raciocinio e use com responsabilidade. Nunca aposte dinheiro que faz falta.</p>
+          <p class="notice-aff"><strong>Publicidade (link de afiliado, 18+):</strong> podemos receber comissao se voce se cadastrar por este link.<br>
+          <a class="aff-cta aff-cta-side" href="http://b.ingoem.casa/t/NTk0ODk1XzM=/" rel="nofollow sponsored noopener" target="_blank">Acessar Bingo em Casa (18+)</a></p>
+          <p class="notice-rg">Aposte com responsabilidade. Apenas para maiores de 18 anos. Defina limites e nao use dinheiro destinado a despesas essenciais.</p>
+        </section>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<main id="articleView">
+  <div class="wrap">
+    <button class="back-btn" id="backBtn" type="button">← Voltar para as análises</button>
+    <div id="articleSlot"></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="hwf-brand">
+        <strong>Palpite — Blog de Esportes</strong>
+        <span>©2026 · Belo Horizonte / Brasil</span>
+      </div>
+      <nav class="hwf-col" aria-label="Categorias">
+        <h3>Categorias</h3>
+        <ul>
+          <li><a class="hwf-link" href="#" data-cat="Futebol">Futebol</a></li>
+          <li><a class="hwf-link" href="#" data-cat="Basquete">Basquete</a></li>
+          <li><a class="hwf-link" href="#" data-cat="Tênis">Tênis</a></li>
+          <li><a class="hwf-link" href="#" data-cat="Outros esportes">Outros esportes</a></li>
+        </ul>
+      </nav>
+      <nav class="hwf-col" aria-label="Blog">
+        <h3>Blog</h3>
+        <ul>
+          <li><a class="hwf-link" href="#" data-goto="home">Últimas análises</a></li>
+          <li><a class="hwf-link" href="#" data-goto="home">Palpite do dia</a></li>
+          <li><a class="hwf-link" href="#" data-goto="home">Mais lidos</a></li>
+        </ul>
+      </nav>
+      <nav class="hwf-col" aria-label="Contato">
+        <h3>Contato</h3>
+        <ul>
+          <li><a class="hwf-link" href="mailto:contato@palpite.blog">contato@palpite.blog</a></li>
+          <li><span class="hwf-link">Seg–Sex · 9h às 18h</span></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-rule">
+      <span>Palpite — Blog de Esportes · ©2026</span>
+      <span>Análise editorial · Sem promessa de acerto</span>
+      <button type="button" class="hwf-up" id="backTopBtn">Voltar ao topo ↑</button>
+    </div>
+  </div>
+</footer>
+
+<script src="js/posts.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
