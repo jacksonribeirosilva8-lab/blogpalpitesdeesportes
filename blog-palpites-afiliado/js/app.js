@@ -12,6 +12,9 @@ var AFFILIATE = {
   promos: [
     {
       id: "primeiro-deposito",
+      headline: "Bônus no primeiro depósito",
+      chips: ["R$5 em free bet nas apostas esportivas", "20 giros extras"],
+      desc: "Deposite e jogue R$50 nos jogos selecionados. No futebol ou nos slots, você escolhe como começar.",
       title: "Primeiro deposito",
       lines: [
         "Seu primeiro deposito na Bingo em Casa ja comeca com bonus!",
@@ -20,11 +23,14 @@ var AFFILIATE = {
         "20 giros extras",
         "No futebol ou nos slots, voce escolhe como comecar."
       ],
-      cta: "Cadastre-se pelo meu link (18+)",
+      cta: "Criar conta e ver o bônus (18+)",
       note: "Consulte as regras completas na plataforma. Texto promocional fornecido pelo parceiro; confirme regras, elegibilidade, prazo e condicoes antes de publicar. Proibido para menores de 18 anos. Jogue com responsabilidade."
     },
     {
       id: "8-anos",
+      headline: "Bingo em Casa: 8 anos no ar",
+      chips: ["Depósito em cripto", "Vantagens exclusivas para quem é de casa"],
+      desc: "8 anos no ar, todo dia. Plataforma segura, saque liberado na hora, depósito em cripto e vantagens exclusivas pra quem é de casa.",
       title: "8 anos no ar",
       banner: "img/BINGOEMCASA_8ANOS_FEED.png",
       bannerAlt: "Banner Bingo em Casa 8 anos",
@@ -33,49 +39,61 @@ var AFFILIATE = {
         "Plataforma segura, saque liberado na hora, deposito em cripto e vantagens exclusivas pra quem e de casa.",
         "Vem jogar."
       ],
-      cta: "Acessar (18+)",
+      cta: "Conhecer a plataforma (18+)",
       note: "Texto promocional fornecido pelo parceiro; confirme condicoes operacionais e oferta na plataforma antes de publicar. +18. Jogue com responsabilidade."
     },
     {
       id: "cashback",
+      headline: "Cashback todo dia",
+      chips: ["Até 20% de volta", "Sem precisar pedir"],
+      desc: "Jogou, voltou.",
       title: "Cashback",
       lines: [
         "Cashback todo dia na Bingo em Casa",
         "Ate 20% de volta, sem precisar pedir. Jogou, voltou."
       ],
-      cta: "Acessar (18+)",
+      cta: "Ver o cashback (18+)",
       note: "Texto promocional fornecido pelo parceiro; confirme percentual, regras, elegibilidade e condicoes na plataforma antes de publicar. +18. Jogue com responsabilidade."
     },
     {
       id: "roleta",
+      headline: "Roleta da Fortuna, toda terça",
+      chips: ["1 giro a cada R$100 apostados", "Prêmio especial de R$10.000", "Giros grátis e BCoins"],
+      desc: "Vale para os jogos participantes. Confira as regras na plataforma.",
       title: "Roleta da Fortuna",
       lines: [
         "Roleta da Fortuna",
         "Toda terca-feira, a cada R$100 apostados nos jogos participantes voce libera 1 giro. Premio especial de R$10.000, alem de giros gratis e BCoins.",
         "Gira ai."
       ],
-      cta: "Acessar (18+)",
+      cta: "Ver a roleta (18+)",
       note: "Texto promocional fornecido pelo parceiro; confirme dia, jogos participantes, regras, prazo e condicoes na plataforma antes de publicar. +18. Jogue com responsabilidade."
     },
     {
       id: "torneio",
+      headline: "Torneio Multiplicador",
+      chips: ["Top 100 premiados", "Mais de R$30.000 em prêmios", "iPhone 18 Pro para o 1º lugar"],
+      desc: "Multiplique, suba, vença.",
       title: "Torneio Multiplicador",
       lines: [
         "Torneio Multiplicador",
         "Top 100 premiados, mais de R$30.000 em premios - e um iPhone 18 Pro pro primeiro lugar.",
         "Multiplique, suba, venca."
       ],
-      cta: "Acessar (18+)",
+      cta: "Ver o torneio (18+)",
       note: "Texto promocional fornecido pelo parceiro; confirme periodo, regras, elegibilidade, premiacao e condicoes na plataforma antes de publicar. +18. Jogue com responsabilidade."
     },
     {
       id: "campeonatos",
+      headline: "Odds ao vivo nos grandes campeonatos",
+      chips: ["Odds ao vivo em todos os jogos", "Do apito inicial ao último lance"],
+      desc: "Os maiores campeonatos estão na Bingo em Casa.",
       title: "Campeonatos",
       lines: [
         "Os maiores campeonatos estao na Bingo em Casa",
         "Odds ao vivo em todos os jogos, do apito inicial ao ultimo lance."
       ],
-      cta: "Acessar (18+)",
+      cta: "Ver os campeonatos (18+)",
       note: "Texto promocional fornecido pelo parceiro; confirme condicoes na plataforma antes de publicar. +18. Jogue com responsabilidade."
     }
   ]
@@ -87,20 +105,67 @@ function promoById(id){
   for(var i=0;i<AFFILIATE.promos.length;i++) if(AFFILIATE.promos[i].id===id) return AFFILIATE.promos[i];
   return AFFILIATE.promos[0];
 }
-function promoHTML(id){
+function affAttrs(where, id){ return 'data-aff="'+where+'" data-promo="'+id+'"'; }
+function ctaLink(p, where, cls){
+  return '<a class="'+cls+'" href="'+AFFILIATE.link+'" rel="nofollow sponsored noopener" target="_blank" '+affAttrs(where,p.id)+'>'+p.cta+'</a>';
+}
+function promoHTML(id, where){
   var p = promoById(id);
-  var lines = p.lines.map(function(l){ return '<p>'+l+'</p>'; }).join("");
-  var banner = (p.banner ? '<a class="aff-banner" href="'+AFFILIATE.link+'" rel="nofollow sponsored noopener" target="_blank" aria-label="Abrir oferta Bingo em Casa (18+)"><img src="'+p.banner+'" alt="'+p.bannerAlt+'" loading="lazy"></a>' : '');
+  where = where || "caixa";
+  var chips = (p.chips||[]).map(function(c){ return '<li>'+c+'</li>'; }).join("");
+  var banner = (p.banner ? '<a class="aff-banner" href="'+AFFILIATE.link+'" rel="nofollow sponsored noopener" target="_blank" '+affAttrs(where+"-banner",p.id)+' aria-label="Abrir oferta Bingo em Casa (18+)"><img src="'+p.banner+'" alt="'+p.bannerAlt+'" loading="lazy"></a>' : '');
   return '<div class="aff-box">'+
-    '<p class="aff-label">Publicidade (link de afiliado, 18+)</p>'+
-    '<p class="aff-disclosure">'+AFFILIATE.disclosure+'</p>'+
+    '<p class="aff-label">Publicidade · link de afiliado · 18+</p>'+
+    '<h4 class="aff-title">'+p.headline+'</h4>'+
+    (chips ? '<ul class="aff-chips">'+chips+'</ul>' : '')+
     banner+
-    '<div class="aff-promo">'+lines+
-      '<p><a class="aff-cta" href="'+AFFILIATE.link+'" rel="nofollow sponsored noopener" target="_blank">'+p.cta+'</a></p>'+
-      '<p class="aff-note">'+PUBLIC_NOTE+'</p>'+
-    '</div>'+
+    '<p class="aff-desc">'+p.desc+'</p>'+
+    '<div class="aff-actions">'+ctaLink(p, where, "aff-cta")+'<span class="aff-18">18+</span></div>'+
+    '<p class="aff-disclosure">'+AFFILIATE.disclosure+'</p>'+
+    '<p class="aff-note">'+PUBLIC_NOTE+'</p>'+
   '</div>';
 }
+function stripHTML(id, where){
+  var p = promoById(id);
+  return '<div class="aff-strip"><div class="aff-strip-txt"><span class="aff-tag">Publicidade · 18+</span><b>'+p.headline+'</b><span>'+(p.chips||[]).slice(0,2).join(" · ")+'</span></div>'+ctaLink(p, where, "aff-cta aff-cta-sm")+'</div>';
+}
+/* barra fixa: aparece depois de rolar ~30% do artigo e o leitor pode fechar */
+var stickyEl = null, stickyDismissed = false, currentPostId = "";
+function onStickyScroll(){
+  if(!stickyEl) return;
+  var h = document.documentElement.scrollHeight - window.innerHeight;
+  stickyEl.classList.toggle("show", h > 0 && window.scrollY / h > 0.3);
+}
+function unmountSticky(){
+  if(stickyEl){ stickyEl.remove(); stickyEl = null; }
+  document.body.classList.remove("has-sticky");
+  window.removeEventListener("scroll", onStickyScroll);
+}
+function mountSticky(id){
+  unmountSticky();
+  if(stickyDismissed) return;
+  var p = promoById(id);
+  stickyEl = document.createElement("div");
+  stickyEl.className = "aff-sticky";
+  stickyEl.setAttribute("role", "complementary");
+  stickyEl.setAttribute("aria-label", "Publicidade");
+  stickyEl.innerHTML = '<span class="aff-tag">Publicidade · 18+</span><b>'+p.headline+'</b>'+ctaLink(p, "fixo", "aff-cta aff-cta-sm")+'<button type="button" class="aff-x" aria-label="Fechar publicidade">×</button>';
+  document.body.appendChild(stickyEl);
+  document.body.classList.add("has-sticky");
+  stickyEl.querySelector(".aff-x").addEventListener("click", function(){ stickyDismissed = true; unmountSticky(); });
+  window.addEventListener("scroll", onStickyScroll, {passive:true});
+  onStickyScroll();
+}
+/* mede qual posição converte: envia evento ao Google Analytics ou ao Plausible, se algum estiver instalado */
+document.addEventListener("click", function(e){
+  var a = e.target.closest ? e.target.closest("a[data-aff]") : null;
+  if(!a) return;
+  var info = {placement:a.getAttribute("data-aff"), promo:a.getAttribute("data-promo"), post:currentPostId || "home"};
+  try{
+    if(window.gtag) window.gtag("event", "affiliate_click", info);
+    if(window.plausible) window.plausible("affiliate_click", {props:info});
+  }catch(_){}
+});
 function responsibleHTML(){
   return '<p class="rg-note"><strong>Jogo responsavel:</strong> '+AFFILIATE.responsible+'</p>';
 }
@@ -199,6 +264,8 @@ function renderSide(){
   document.getElementById("rankList").innerHTML = top.map(function(p,i){
     return '<button class="rank-row" type="button" data-open="'+p.id+'"><span class="n">0'+(i+1)+'</span><span class="t">'+p.title+'</span></button>';
   }).join("");
+  var side = document.getElementById("sideOffer");
+  if(side) side.innerHTML = '<h4>Oferta do parceiro</h4>'+promoHTML("primeiro-deposito", "lateral");
   bindOpen();
 }
 function renderTicker(){
@@ -235,7 +302,15 @@ function openArticle(id){
     if(idx===2) return "<h3>O que pode mudar o palpite</h3><p>"+par+"</p>";
     return "<p>"+par+"</p>";
   }).join("");
-  var promoId = promoForPost(p, pIndex);
+  var promoA = promoForPost(p, pIndex);
+  var promoB = (promoA === "primeiro-deposito") ? "cashback" : "primeiro-deposito";
+  var promoC = "roleta";
+  if(promoC === promoA || promoC === promoB) promoC = "torneio";
+  currentPostId = p.id;
+  var parts = p.body.map(function(par, idx){
+    return idx===2 ? "<h3>O que pode mudar o palpite</h3><p>"+par+"</p>" : "<p>"+par+"</p>";
+  });
+  var bodyHTML = parts.slice(0,2).join("") + promoHTML(promoB, "meio") + parts.slice(2).join("");
   document.getElementById("articleSlot").innerHTML =
     '<div class="art-hero"><img src="'+p.img+'" alt="'+p.alt+'"></div>'+
     '<div class="art-head"><span class="cat">'+p.cat+'</span><h2>'+p.title+'</h2><p class="dek">'+p.excerpt+'</p>'+
@@ -243,22 +318,25 @@ function openArticle(id){
     '<div class="art-pick"><h4>Palpite da analise</h4><div class="big">'+p.pick+'</div>'+
     '<p>Mercado observado: <b style="color:var(--ink)">'+p.market+'</b>. '+confExplain(p)+'</p>'+
     '<div class="row"><span>'+confLabel(p)+' <b>'+p.conf+'%</b></span><span>Categoria <b>'+p.cat+'</b></span><span>Publicado <b>'+p.date+'</b></span></div></div>'+
-    promoHTML(promoId)+
+    stripHTML(promoA, "topo")+
     responsibleHTML()+
     '<div class="art-body">'+bodyHTML+'</div>'+
-    '<div class="aff-inline">'+promoHTML("roleta")+'</div>'+
+    promoHTML(promoC, "fim")+
     responsibleHTML()+
     '<div class="related"><h4>Continue lendo</h4><div class="related-list">'+
       rel.slice(0,2).map(function(r){
         return '<button class="rel-card" type="button" data-open="'+r.id+'"><img src="'+r.img+'" alt="'+r.alt+'"><span><span class="cat">'+r.cat+'</span><br><span class="t">'+r.title+'</span></span></button>';
       }).join("")+
     '</div></div>';
+  mountSticky(promoB);
   homeView.style.display="none";
   articleView.style.display="block";
   window.scrollTo({top:0, behavior:"instant"});
   bindOpen();
 }
 document.getElementById("backBtn").addEventListener("click", function(){
+  unmountSticky();
+  currentPostId = "";
   articleView.style.display="none";
   homeView.style.display="";
   window.scrollTo({top:0, behavior:"instant"});
