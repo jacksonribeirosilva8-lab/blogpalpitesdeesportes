@@ -1,23 +1,5 @@
 [
   {
-    "kickoff": "2026-12-18T17:30:00Z",
-    "when": "Sex - 18 dez - 14h30",
-    "teams": "Frosinone x Lazio",
-    "pick": "Mercado: <b>Mais de 3,5 gols</b>"
-  },
-  {
-    "kickoff": "2026-12-18T19:30:00Z",
-    "when": "Sex - 18 dez - 16h30",
-    "teams": "Bayern Munich x Werder Bremen",
-    "pick": "Mercado: <b>Bayern Munich vence</b>"
-  },
-  {
-    "kickoff": "2026-12-18T19:45:00Z",
-    "when": "Sex - 18 dez - 16h45",
-    "teams": "Lecce x Inter Milan",
-    "pick": "Mercado: <b>Inter Milan vence</b>"
-  },
-  {
     "kickoff": "2026-12-19T12:30:00Z",
     "when": "Sáb - 19 dez - 9h30",
     "teams": "Brentford x Newcastle United",
@@ -33,6 +15,24 @@
     "kickoff": "2026-12-19T14:00:00Z",
     "when": "Sáb - 19 dez - 11h00",
     "teams": "Sassuolo x Parma",
-    "pick": "Mercado: <b>Mais de 2,5 gols</b>"
+    "pick": "Mercado: <b>Sassuolo vence</b>"
+  },
+  {
+    "kickoff": "2026-12-19T14:30:00Z",
+    "when": "Sáb - 19 dez - 11h30",
+    "teams": "FSV Mainz 05 x 1. FC Köln",
+    "pick": "Mercado: <b>Menos de 3,5 gols</b>"
+  },
+  {
+    "kickoff": "2026-12-19T14:30:00Z",
+    "when": "Sáb - 19 dez - 11h30",
+    "teams": "Augsburg x SC Paderborn",
+    "pick": "Mercado: <b>Augsburg vence</b>"
+  },
+  {
+    "kickoff": "2026-12-19T14:30:00Z",
+    "when": "Sáb - 19 dez - 11h30",
+    "teams": "Bayer Leverkusen x Eintracht Frankfurt",
+    "pick": "Mercado: <b>Bayer Leverkusen vence</b>"
   }
 ]
