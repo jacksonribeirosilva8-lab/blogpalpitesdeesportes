@@ -2,206 +2,6 @@
    Não edite à mão: rode o script (ou edite data/posts.json e use --build-only). */
 var POSTS = [
  {
-  "id": "brentford-x-newcastle-united-20261219",
-  "eventId": "fc73f0c76cc7c7d2a4c371486578dddd",
-  "source": "auto",
-  "sport": "soccer_epl",
-  "cat": "Futebol",
-  "title": "Brentford x Newcastle United: o que as odds dizem",
-  "excerpt": "O mercado dá 59% para &quot;Mais de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
-  "author": "Redação Palpite · análise automatizada",
-  "date": "18 de dez de 2026",
-  "read": "2 min de leitura",
-  "img": "img/posts/fut-europeu-dezembro.jpg",
-  "alt": "Estádio de futebol lotado à noite sob os refletores",
-  "pick": "Mais de 2,5 gols",
-  "market": "Total de gols (over)",
-  "conf": 59,
-  "books": 25,
-  "kickoff": "2026-12-19T12:30:00Z",
-  "body": [
-   "Brentford e Newcastle United se enfrentam sáb, 19 de dez às 9h30 (horário de Brasília), pelo EPL. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
-   "No mercado &quot;Total de gols (over)&quot;, a opção &quot;Mais de 2,5 gols&quot; aparece com probabilidade média de 59%. A melhor odd encontrada é 1,64 e a margem média das casas fica em 5,8%. No total de gols, a linha mais comum é 2,5, com 58,9% para mais e 41,1% para menos.",
-   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
-   "Lembre que probabilidade não é garantia: um evento de 59% não acontece em cerca de 41 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
-  ]
- },
- {
-  "id": "sassuolo-x-parma-20261219",
-  "eventId": "b857ec611e5bcede079ed808e01ddc22",
-  "source": "auto",
-  "sport": "soccer_italy_serie_a",
-  "cat": "Futebol",
-  "title": "Sassuolo x Parma: o que as odds dizem",
-  "excerpt": "O mercado dá 52% para &quot;Mais de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
-  "author": "Redação Palpite · análise automatizada",
-  "date": "18 de dez de 2026",
-  "read": "2 min de leitura",
-  "img": "img/posts/champions-confronto-direto.jpg",
-  "alt": "Jogador de futebol acertando um voleio em estádio iluminado à noite",
-  "pick": "Mais de 2,5 gols",
-  "market": "Total de gols (over)",
-  "conf": 52,
-  "books": 25,
-  "kickoff": "2026-12-19T14:00:00Z",
-  "body": [
-   "Sassuolo e Parma se enfrentam sáb, 19 de dez às 11h00 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
-   "No mercado &quot;Total de gols (over)&quot;, a opção &quot;Mais de 2,5 gols&quot; aparece com probabilidade média de 52%. A melhor odd encontrada é 1,94 e a margem média das casas fica em 6,1%. No total de gols, a linha mais comum é 2,5, com 52,1% para mais e 47,9% para menos.",
-   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
-   "Lembre que probabilidade não é garantia: um evento de 52% não acontece em cerca de 48 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
-  ]
- },
- {
-  "id": "bournemouth-x-coventry-city-20261219",
-  "eventId": "f5e520d67f4c776f3b24ba967e835d4c",
-  "source": "auto",
-  "sport": "soccer_epl",
-  "cat": "Futebol",
-  "title": "Bournemouth x Coventry City: o que as odds dizem",
-  "excerpt": "O mercado dá 68% para &quot;Bournemouth vence&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
-  "author": "Redação Palpite · análise automatizada",
-  "date": "18 de dez de 2026",
-  "read": "2 min de leitura",
-  "img": "img/posts/fut-europeu-dezembro.jpg",
-  "alt": "Estádio de futebol lotado à noite sob os refletores",
-  "pick": "Bournemouth vence",
-  "market": "Resultado final (1X2)",
-  "conf": 68,
-  "books": 25,
-  "kickoff": "2026-12-19T15:00:00Z",
-  "body": [
-   "Bournemouth e Coventry City se enfrentam sáb, 19 de dez às 12h00 (horário de Brasília), pelo EPL. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
-   "No mercado &quot;Resultado final (1X2)&quot;, a opção &quot;Bournemouth vence&quot; aparece com probabilidade média de 68%. A melhor odd encontrada é 1,43 e a margem média das casas fica em 5,7%. Entre as casas, essa odd vai de 1,32 a 1,43. No total de gols, a linha mais comum é 3,5, com 41,0% para mais e 59,0% para menos.",
-   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
-   "Lembre que probabilidade não é garantia: um evento de 68% não acontece em cerca de 32 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
-  ]
- },
- {
-  "id": "leeds-united-x-fulham-20261219",
-  "eventId": "66284619d2539becc21eabc92bcfdc67",
-  "source": "auto",
-  "sport": "soccer_epl",
-  "cat": "Futebol",
-  "title": "Leeds United x Fulham: o que as odds dizem",
-  "excerpt": "O mercado dá 53% para &quot;Leeds United vence&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
-  "author": "Redação Palpite · análise automatizada",
-  "date": "18 de dez de 2026",
-  "read": "2 min de leitura",
-  "img": "img/posts/fut-europeu-dezembro.jpg",
-  "alt": "Estádio de futebol lotado à noite sob os refletores",
-  "pick": "Leeds United vence",
-  "market": "Resultado final (1X2)",
-  "conf": 53,
-  "books": 25,
-  "kickoff": "2026-12-19T15:00:00Z",
-  "body": [
-   "Leeds United e Fulham se enfrentam sáb, 19 de dez às 12h00 (horário de Brasília), pelo EPL. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
-   "No mercado &quot;Resultado final (1X2)&quot;, a opção &quot;Leeds United vence&quot; aparece com probabilidade média de 53%. A melhor odd encontrada é 1,87 e a margem média das casas fica em 5,6%. Entre as casas, essa odd vai de 1,71 a 1,87. No total de gols, a linha mais comum é 2,5, com 48,1% para mais e 51,9% para menos.",
-   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
-   "Lembre que probabilidade não é garantia: um evento de 53% não acontece em cerca de 47 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
-  ]
- },
- {
-  "id": "manchester-city-x-hull-city-20261219",
-  "eventId": "071f9e0e91b0a046d4ea64ceb0634310",
-  "source": "auto",
-  "sport": "soccer_epl",
-  "cat": "Futebol",
-  "title": "Manchester City x Hull City: o que as odds dizem",
-  "excerpt": "O mercado dá 53% para &quot;Menos de 3,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
-  "author": "Redação Palpite · análise automatizada",
-  "date": "18 de dez de 2026",
-  "read": "2 min de leitura",
-  "img": "img/posts/champions-confronto-direto.jpg",
-  "alt": "Jogador de futebol acertando um voleio em estádio iluminado à noite",
-  "pick": "Menos de 3,5 gols",
-  "market": "Total de gols (under)",
-  "conf": 53,
-  "books": 25,
-  "kickoff": "2026-12-19T15:00:00Z",
-  "body": [
-   "Manchester City e Hull City se enfrentam sáb, 19 de dez às 12h00 (horário de Brasília), pelo EPL. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
-   "No mercado &quot;Total de gols (under)&quot;, a opção &quot;Menos de 3,5 gols&quot; aparece com probabilidade média de 53%. A melhor odd encontrada é 1,88 e a margem média das casas fica em 5,7%. No total de gols, a linha mais comum é 3,5, com 47,3% para mais e 52,7% para menos.",
-   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
-   "Lembre que probabilidade não é garantia: um evento de 53% não acontece em cerca de 47 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
-  ]
- },
- {
-  "id": "ac-milan-x-como-20261219",
-  "eventId": "63ec986b44f57f7b3ac8236fcb1f5436",
-  "source": "auto",
-  "sport": "soccer_italy_serie_a",
-  "cat": "Futebol",
-  "title": "AC Milan x Como: o que as odds dizem",
-  "excerpt": "O mercado dá 54% para &quot;Mais de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
-  "author": "Redação Palpite · análise automatizada",
-  "date": "18 de dez de 2026",
-  "read": "2 min de leitura",
-  "img": "img/posts/champions-confronto-direto.jpg",
-  "alt": "Jogador de futebol acertando um voleio em estádio iluminado à noite",
-  "pick": "Mais de 2,5 gols",
-  "market": "Total de gols (over)",
-  "conf": 54,
-  "books": 25,
-  "kickoff": "2026-12-19T17:00:00Z",
-  "body": [
-   "AC Milan e Como se enfrentam sáb, 19 de dez às 14h00 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
-   "No mercado &quot;Total de gols (over)&quot;, a opção &quot;Mais de 2,5 gols&quot; aparece com probabilidade média de 54%. A melhor odd encontrada é 1,83 e a margem média das casas fica em 6,3%. No total de gols, a linha mais comum é 2,5, com 53,7% para mais e 46,3% para menos.",
-   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
-   "Lembre que probabilidade não é garantia: um evento de 54% não acontece em cerca de 46 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
-  ]
- },
- {
-  "id": "liverpool-x-tottenham-hotspur-20261219",
-  "eventId": "6a21bda9a4928a268d1cf1c325cc4c2e",
-  "source": "auto",
-  "sport": "soccer_epl",
-  "cat": "Futebol",
-  "title": "Liverpool x Tottenham Hotspur: o que as odds dizem",
-  "excerpt": "O mercado dá 57% para &quot;Menos de 3,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
-  "author": "Redação Palpite · análise automatizada",
-  "date": "19 de dez de 2026",
-  "read": "2 min de leitura",
-  "img": "img/posts/champions-confronto-direto.jpg",
-  "alt": "Jogador de futebol acertando um voleio em estádio iluminado à noite",
-  "pick": "Menos de 3,5 gols",
-  "market": "Total de gols (under)",
-  "conf": 57,
-  "books": 25,
-  "kickoff": "2026-12-19T17:30:00Z",
-  "body": [
-   "Liverpool e Tottenham Hotspur se enfrentam sáb, 19 de dez às 14h30 (horário de Brasília), pelo EPL. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
-   "No mercado &quot;Total de gols (under)&quot;, a opção &quot;Menos de 3,5 gols&quot; aparece com probabilidade média de 57%. A melhor odd encontrada é 1,69 e a margem média das casas fica em 5,0%. No total de gols, a linha mais comum é 3,5, com 42,5% para mais e 57,5% para menos.",
-   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
-   "Lembre que probabilidade não é garantia: um evento de 57% não acontece em cerca de 43 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
-  ]
- },
- {
-  "id": "as-roma-x-juventus-20261219",
-  "eventId": "609b2e14389497dc5d19d823b8afba64",
-  "source": "auto",
-  "sport": "soccer_italy_serie_a",
-  "cat": "Futebol",
-  "title": "AS Roma x Juventus: o que as odds dizem",
-  "excerpt": "O mercado dá 56% para &quot;Mais de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
-  "author": "Redação Palpite · análise automatizada",
-  "date": "19 de dez de 2026",
-  "read": "2 min de leitura",
-  "img": "img/posts/champions-confronto-direto.jpg",
-  "alt": "Jogador de futebol acertando um voleio em estádio iluminado à noite",
-  "pick": "Mais de 2,5 gols",
-  "market": "Total de gols (over)",
-  "conf": 56,
-  "books": 25,
-  "kickoff": "2026-12-19T19:45:00Z",
-  "body": [
-   "AS Roma e Juventus se enfrentam sáb, 19 de dez às 16h45 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
-   "No mercado &quot;Total de gols (over)&quot;, a opção &quot;Mais de 2,5 gols&quot; aparece com probabilidade média de 56%. A melhor odd encontrada é 1,76 e a margem média das casas fica em 5,9%. No total de gols, a linha mais comum é 2,5, com 56,1% para mais e 43,9% para menos.",
-   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
-   "Lembre que probabilidade não é garantia: um evento de 56% não acontece em cerca de 44 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
-  ]
- },
- {
   "id": "fiorentina-x-bologna-20261220",
   "eventId": "14c4687a6704cdfd2e1fbec6e1830d9d",
   "source": "auto",
@@ -299,6 +99,156 @@ var POSTS = [
    "No mercado &quot;Total de gols (under)&quot;, a opção &quot;Menos de 2,5 gols&quot; aparece com probabilidade média de 53%. A melhor odd encontrada é 1,86 e a margem média das casas fica em 5,6%. No total de gols, a linha mais comum é 2,5, com 46,5% para mais e 53,5% para menos.",
    "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
    "Lembre que probabilidade não é garantia: um evento de 53% não acontece em cerca de 47 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "torino-x-cagliari-20261220",
+  "eventId": "e00b62b544ba4129ded230c9b0070d16",
+  "source": "auto",
+  "sport": "soccer_italy_serie_a",
+  "cat": "Futebol",
+  "title": "Torino x Cagliari: o que as odds dizem",
+  "excerpt": "O mercado dá 55% para &quot;Menos de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "20 de dez de 2026",
+  "read": "2 min de leitura",
+  "img": "img/posts/champions-confronto-direto.jpg",
+  "alt": "Jogador de futebol acertando um voleio em estádio iluminado à noite",
+  "pick": "Menos de 2,5 gols",
+  "market": "Total de gols (under)",
+  "conf": 55,
+  "books": 25,
+  "kickoff": "2026-12-20T14:00:00Z",
+  "body": [
+   "Torino e Cagliari se enfrentam dom, 20 de dez às 11h00 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Total de gols (under)&quot;, a opção &quot;Menos de 2,5 gols&quot; aparece com probabilidade média de 55%. A melhor odd encontrada é 1,81 e a margem média das casas fica em 5,6%. No total de gols, a linha mais comum é 2,5, com 45,4% para mais e 54,6% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 55% não acontece em cerca de 45 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "venezia-x-monza-20261220",
+  "eventId": "3696f180e157affafd42bcf81e2e1f5f",
+  "source": "auto",
+  "sport": "soccer_italy_serie_a",
+  "cat": "Futebol",
+  "title": "Venezia x Monza: o que as odds dizem",
+  "excerpt": "O mercado dá 53% para &quot;Mais de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "20 de dez de 2026",
+  "read": "2 min de leitura",
+  "img": "img/posts/champions-confronto-direto.jpg",
+  "alt": "Jogador de futebol acertando um voleio em estádio iluminado à noite",
+  "pick": "Mais de 2,5 gols",
+  "market": "Total de gols (over)",
+  "conf": 53,
+  "books": 25,
+  "kickoff": "2026-12-20T14:00:00Z",
+  "body": [
+   "Venezia e Monza se enfrentam dom, 20 de dez às 11h00 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Total de gols (over)&quot;, a opção &quot;Mais de 2,5 gols&quot; aparece com probabilidade média de 53%. A melhor odd encontrada é 1,88 e a margem média das casas fica em 5,7%. No total de gols, a linha mais comum é 2,5, com 53,2% para mais e 46,8% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 53% não acontece em cerca de 47 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "arsenal-x-manchester-united-20261220",
+  "eventId": "62a071dd8ec7c330800083b0cec9f74c",
+  "source": "auto",
+  "sport": "soccer_epl",
+  "cat": "Futebol",
+  "title": "Arsenal x Manchester United: o que as odds dizem",
+  "excerpt": "O mercado dá 69% para &quot;Arsenal vence&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "20 de dez de 2026",
+  "read": "2 min de leitura",
+  "img": "img/posts/fut-europeu-dezembro.jpg",
+  "alt": "Estádio de futebol lotado à noite sob os refletores",
+  "pick": "Arsenal vence",
+  "market": "Resultado final (1X2)",
+  "conf": 69,
+  "books": 25,
+  "kickoff": "2026-12-20T16:30:00Z",
+  "body": [
+   "Arsenal e Manchester United se enfrentam dom, 20 de dez às 13h30 (horário de Brasília), pelo EPL. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Resultado final (1X2)&quot;, a opção &quot;Arsenal vence&quot; aparece com probabilidade média de 69%. A melhor odd encontrada é 1,41 e a margem média das casas fica em 5,0%. Entre as casas, essa odd vai de 1,3 a 1,41. No total de gols, a linha mais comum é 3,5, com 44,0% para mais e 56,0% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 69% não acontece em cerca de 31 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "genoa-x-udinese-20261220",
+  "eventId": "2876473402d898662157c4c2fbf7a033",
+  "source": "auto",
+  "sport": "soccer_italy_serie_a",
+  "cat": "Futebol",
+  "title": "Genoa x Udinese: o que as odds dizem",
+  "excerpt": "O mercado dá 58% para &quot;Menos de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "20 de dez de 2026",
+  "read": "2 min de leitura",
+  "img": "img/posts/champions-confronto-direto.jpg",
+  "alt": "Jogador de futebol acertando um voleio em estádio iluminado à noite",
+  "pick": "Menos de 2,5 gols",
+  "market": "Total de gols (under)",
+  "conf": 58,
+  "books": 25,
+  "kickoff": "2026-12-20T17:00:00Z",
+  "body": [
+   "Genoa e Udinese se enfrentam dom, 20 de dez às 14h00 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Total de gols (under)&quot;, a opção &quot;Menos de 2,5 gols&quot; aparece com probabilidade média de 58%. A melhor odd encontrada é 1,72 e a margem média das casas fica em 5,6%. No total de gols, a linha mais comum é 2,5, com 41,7% para mais e 58,3% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 58% não acontece em cerca de 42 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "atalanta-bc-x-napoli-20261220",
+  "eventId": "552b63b2a82982737926242c050629ef",
+  "source": "auto",
+  "sport": "soccer_italy_serie_a",
+  "cat": "Futebol",
+  "title": "Atalanta BC x Napoli: o que as odds dizem",
+  "excerpt": "O mercado dá 54% para &quot;Menos de 3,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "20 de dez de 2026",
+  "read": "2 min de leitura",
+  "img": "img/posts/champions-confronto-direto.jpg",
+  "alt": "Jogador de futebol acertando um voleio em estádio iluminado à noite",
+  "pick": "Menos de 3,5 gols",
+  "market": "Total de gols (under)",
+  "conf": 54,
+  "books": 25,
+  "kickoff": "2026-12-20T19:45:00Z",
+  "body": [
+   "Atalanta BC e Napoli se enfrentam dom, 20 de dez às 16h45 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Total de gols (under)&quot;, a opção &quot;Menos de 3,5 gols&quot; aparece com probabilidade média de 54%. A melhor odd encontrada é 1,86 e a margem média das casas fica em 5,7%. No total de gols, a linha mais comum é 3,5, com 45,9% para mais e 54,1% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 54% não acontece em cerca de 46 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "chelsea-x-aston-villa-20261221",
+  "eventId": "99bda48fd8bed04e7157ac15a1b50a9a",
+  "source": "auto",
+  "sport": "soccer_epl",
+  "cat": "Futebol",
+  "title": "Chelsea x Aston Villa: o que as odds dizem",
+  "excerpt": "O mercado dá 59% para &quot;Menos de 3,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "20 de dez de 2026",
+  "read": "2 min de leitura",
+  "img": "img/posts/fut-europeu-dezembro.jpg",
+  "alt": "Estádio de futebol lotado à noite sob os refletores",
+  "pick": "Menos de 3,5 gols",
+  "market": "Total de gols (under)",
+  "conf": 59,
+  "books": 25,
+  "kickoff": "2026-12-21T20:00:00Z",
+  "body": [
+   "Chelsea e Aston Villa se enfrentam seg, 21 de dez às 17h00 (horário de Brasília), pelo EPL. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Total de gols (under)&quot;, a opção &quot;Menos de 3,5 gols&quot; aparece com probabilidade média de 59%. A melhor odd encontrada é 1,65 e a margem média das casas fica em 5,9%. No total de gols, a linha mais comum é 3,5, com 40,9% para mais e 59,1% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 59% não acontece em cerca de 41 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
   ]
  },
  {
@@ -509,35 +459,35 @@ var POSTS = [
 
 var UPCOMING = [
  {
-  "when": "Sáb - 19 dez - 9h30",
-  "teams": "Brentford x Newcastle United",
+  "when": "Dom - 20 dez - 8h30",
+  "teams": "Fiorentina x Bologna",
   "pick": "Mercado: <b>Mais de 2,5 gols</b>"
  },
  {
-  "when": "Sáb - 19 dez - 10h00",
-  "teams": "Sevilla x Real Racing Club de Santander",
-  "pick": "Mercado: <b>Sevilla vence</b>"
+  "when": "Dom - 20 dez - 10h00",
+  "teams": "Rayo Vallecano x Málaga",
+  "pick": "Mercado: <b>Rayo Vallecano vence</b>"
  },
  {
-  "when": "Sáb - 19 dez - 11h00",
-  "teams": "Sassuolo x Parma",
-  "pick": "Mercado: <b>Sassuolo vence</b>"
+  "when": "Dom - 20 dez - 11h00",
+  "teams": "Brighton and Hove Albion x Ipswich Town",
+  "pick": "Mercado: <b>Brighton and Hove Albion vence</b>"
  },
  {
-  "when": "Sáb - 19 dez - 11h30",
-  "teams": "FSV Mainz 05 x 1. FC Köln",
-  "pick": "Mercado: <b>Menos de 3,5 gols</b>"
+  "when": "Dom - 20 dez - 11h00",
+  "teams": "Sunderland x Crystal Palace",
+  "pick": "Mercado: <b>Menos de 2,5 gols</b>"
  },
  {
-  "when": "Sáb - 19 dez - 11h30",
-  "teams": "Augsburg x SC Paderborn",
-  "pick": "Mercado: <b>Augsburg vence</b>"
+  "when": "Dom - 20 dez - 11h00",
+  "teams": "Nottingham Forest x Everton",
+  "pick": "Mercado: <b>Menos de 2,5 gols</b>"
  },
  {
-  "when": "Sáb - 19 dez - 11h30",
-  "teams": "Bayer Leverkusen x Eintracht Frankfurt",
-  "pick": "Mercado: <b>Bayer Leverkusen vence</b>"
+  "when": "Dom - 20 dez - 11h00",
+  "teams": "Torino x Cagliari",
+  "pick": "Mercado: <b>Menos de 2,5 gols</b>"
  }
 ];
 
-var SITE_UPDATED = "19 de dezembro de 2026";
+var SITE_UPDATED = "20 de dezembro de 2026";
