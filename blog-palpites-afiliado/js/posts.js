@@ -215,4 +215,4 @@ var UPCOMING = [
  }
 ];
 
-var SITE_UPDATED = "22 de dezembro de 2026";
+var SITE_UPDATED = "23 de dezembro de 2026";
