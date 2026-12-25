@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "kickoff": "2026-12-26T12:30:00Z",
+    "when": "Sáb - 26 dez - 9h30",
+    "teams": "Aston Villa x Leeds United",
+    "pick": "Mercado: <b>Mais de 2,5 gols</b>"
+  },
+  {
+    "kickoff": "2026-12-26T15:00:00Z",
+    "when": "Sáb - 26 dez - 12h00",
+    "teams": "Tottenham Hotspur x Bournemouth",
+    "pick": "Mercado: <b>Mais de 2,5 gols</b>"
+  },
+  {
+    "kickoff": "2026-12-26T15:00:00Z",
+    "when": "Sáb - 26 dez - 12h00",
+    "teams": "Ipswich Town x Brentford",
+    "pick": "Mercado: <b>Mais de 2,5 gols</b>"
+  },
+  {
+    "kickoff": "2026-12-26T15:00:00Z",
+    "when": "Sáb - 26 dez - 12h00",
+    "teams": "Fulham x Brighton and Hove Albion",
+    "pick": "Mercado: <b>Mais de 2,5 gols</b>"
+  },
+  {
+    "kickoff": "2026-12-26T15:00:00Z",
+    "when": "Sáb - 26 dez - 12h00",
+    "teams": "Everton x Sunderland",
+    "pick": "Mercado: <b>Menos de 2,5 gols</b>"
+  },
+  {
+    "kickoff": "2026-12-26T17:30:00Z",
+    "when": "Sáb - 26 dez - 14h30",
+    "teams": "Hull City x Liverpool",
+    "pick": "Mercado: <b>Liverpool vence</b>"
+  }
+]
