@@ -1,38 +1,20 @@
 [
   {
-    "kickoff": "2026-12-26T12:30:00Z",
-    "when": "Sáb - 26 dez - 9h30",
-    "teams": "Aston Villa x Leeds United",
+    "kickoff": "2026-12-27T14:00:00Z",
+    "when": "Dom - 27 dez - 11h00",
+    "teams": "Coventry City x Chelsea",
+    "pick": "Mercado: <b>Chelsea vence</b>"
+  },
+  {
+    "kickoff": "2026-12-27T16:30:00Z",
+    "when": "Dom - 27 dez - 13h30",
+    "teams": "Manchester United x Nottingham Forest",
     "pick": "Mercado: <b>Mais de 2,5 gols</b>"
   },
   {
-    "kickoff": "2026-12-26T15:00:00Z",
-    "when": "Sáb - 26 dez - 12h00",
-    "teams": "Tottenham Hotspur x Bournemouth",
-    "pick": "Mercado: <b>Mais de 2,5 gols</b>"
-  },
-  {
-    "kickoff": "2026-12-26T15:00:00Z",
-    "when": "Sáb - 26 dez - 12h00",
-    "teams": "Ipswich Town x Brentford",
-    "pick": "Mercado: <b>Mais de 2,5 gols</b>"
-  },
-  {
-    "kickoff": "2026-12-26T15:00:00Z",
-    "when": "Sáb - 26 dez - 12h00",
-    "teams": "Fulham x Brighton and Hove Albion",
-    "pick": "Mercado: <b>Mais de 2,5 gols</b>"
-  },
-  {
-    "kickoff": "2026-12-26T15:00:00Z",
-    "when": "Sáb - 26 dez - 12h00",
-    "teams": "Everton x Sunderland",
-    "pick": "Mercado: <b>Menos de 2,5 gols</b>"
-  },
-  {
-    "kickoff": "2026-12-26T17:30:00Z",
-    "when": "Sáb - 26 dez - 14h30",
-    "teams": "Hull City x Liverpool",
-    "pick": "Mercado: <b>Liverpool vence</b>"
+    "kickoff": "2026-12-27T19:00:00Z",
+    "when": "Dom - 27 dez - 16h00",
+    "teams": "Crystal Palace x Arsenal",
+    "pick": "Mercado: <b>Arsenal vence</b>"
   }
 ]
