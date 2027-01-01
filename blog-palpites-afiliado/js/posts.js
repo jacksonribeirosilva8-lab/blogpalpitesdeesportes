@@ -27,6 +27,156 @@ var POSTS = [
   ]
  },
  {
+  "id": "cagliari-x-genoa-20270102",
+  "eventId": "af77ba575e7ab544baf7f063b89d1d3c",
+  "source": "auto",
+  "sport": "soccer_italy_serie_a",
+  "cat": "Futebol",
+  "title": "Cagliari x Genoa: o que as odds dizem",
+  "excerpt": "O mercado dá 61% para &quot;Menos de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "1 de jan de 2027",
+  "read": "2 min de leitura",
+  "img": "img/posts/champions-confronto-direto.jpg",
+  "alt": "Jogador de futebol acertando um voleio em estádio iluminado à noite",
+  "pick": "Menos de 2,5 gols",
+  "market": "Total de gols (under)",
+  "conf": 61,
+  "books": 25,
+  "kickoff": "2027-01-02T11:30:00Z",
+  "body": [
+   "Cagliari e Genoa se enfrentam sáb, 2 de jan às 8h30 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Total de gols (under)&quot;, a opção &quot;Menos de 2,5 gols&quot; aparece com probabilidade média de 61%. A melhor odd encontrada é 1,6 e a margem média das casas fica em 5,5%. No total de gols, a linha mais comum é 2,5, com 38,9% para mais e 61,1% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 61% não acontece em cerca de 39 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "brighton-and-hove-albion-x-manchester-united-20270102",
+  "eventId": "463e4b62d1ce56e5db8c960ad4543782",
+  "source": "auto",
+  "sport": "soccer_epl",
+  "cat": "Futebol",
+  "title": "Brighton and Hove Albion x Manchester United: o que as odds dizem",
+  "excerpt": "O mercado dá 59% para &quot;Menos de 3,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "1 de jan de 2027",
+  "read": "2 min de leitura",
+  "img": "img/posts/fut-europeu-dezembro.jpg",
+  "alt": "Estádio de futebol lotado à noite sob os refletores",
+  "pick": "Menos de 3,5 gols",
+  "market": "Total de gols (under)",
+  "conf": 59,
+  "books": 24,
+  "kickoff": "2027-01-02T12:30:00Z",
+  "body": [
+   "Brighton and Hove Albion e Manchester United se enfrentam sáb, 2 de jan às 9h30 (horário de Brasília), pelo EPL. Esta análise parte das odds de 24 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Total de gols (under)&quot;, a opção &quot;Menos de 3,5 gols&quot; aparece com probabilidade média de 59%. A melhor odd encontrada é 1,68 e a margem média das casas fica em 5,5%. No total de gols, a linha mais comum é 3,5, com 41,2% para mais e 58,8% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 59% não acontece em cerca de 41 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "torino-x-venezia-20270102",
+  "eventId": "cfbcaad691a9bb0dd489b71b3e36af54",
+  "source": "auto",
+  "sport": "soccer_italy_serie_a",
+  "cat": "Futebol",
+  "title": "Torino x Venezia: o que as odds dizem",
+  "excerpt": "O mercado dá 52% para &quot;Menos de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "1 de jan de 2027",
+  "read": "2 min de leitura",
+  "img": "img/posts/fut-europeu-dezembro.jpg",
+  "alt": "Estádio de futebol lotado à noite sob os refletores",
+  "pick": "Menos de 2,5 gols",
+  "market": "Total de gols (under)",
+  "conf": 52,
+  "books": 25,
+  "kickoff": "2027-01-02T14:00:00Z",
+  "body": [
+   "Torino e Venezia se enfrentam sáb, 2 de jan às 11h00 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Total de gols (under)&quot;, a opção &quot;Menos de 2,5 gols&quot; aparece com probabilidade média de 52%. A melhor odd encontrada é 1,87 e a margem média das casas fica em 5,5%. No total de gols, a linha mais comum é 2,5, com 47,5% para mais e 52,5% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 52% não acontece em cerca de 48 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "fiorentina-x-lazio-20270102",
+  "eventId": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+  "source": "auto",
+  "sport": "soccer_italy_serie_a",
+  "cat": "Futebol",
+  "title": "Fiorentina x Lazio: o que as odds dizem",
+  "excerpt": "O mercado dá 60% para &quot;Mais de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "1 de jan de 2027",
+  "read": "2 min de leitura",
+  "img": "img/posts/fut-europeu-dezembro.jpg",
+  "alt": "Estádio de futebol lotado à noite sob os refletores",
+  "pick": "Mais de 2,5 gols",
+  "market": "Total de gols (over)",
+  "conf": 60,
+  "books": 24,
+  "kickoff": "2027-01-02T14:00:00Z",
+  "body": [
+   "Fiorentina e Lazio se enfrentam sáb, 2 de jan às 11h00 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 24 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Total de gols (over)&quot;, a opção &quot;Mais de 2,5 gols&quot; aparece com probabilidade média de 60%. A melhor odd encontrada é 1,66 e a margem média das casas fica em 5,8%. No total de gols, a linha mais comum é 2,5, com 59,6% para mais e 40,4% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 60% não acontece em cerca de 40 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "as-roma-x-frosinone-20270102",
+  "eventId": "548e3a827dcbe0ca258fc8b87c6cf651",
+  "source": "auto",
+  "sport": "soccer_italy_serie_a",
+  "cat": "Futebol",
+  "title": "AS Roma x Frosinone: o que as odds dizem",
+  "excerpt": "O mercado dá 65% para &quot;AS Roma vence&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "1 de jan de 2027",
+  "read": "2 min de leitura",
+  "img": "img/posts/fut-europeu-dezembro.jpg",
+  "alt": "Estádio de futebol lotado à noite sob os refletores",
+  "pick": "AS Roma vence",
+  "market": "Resultado final (1X2)",
+  "conf": 65,
+  "books": 25,
+  "kickoff": "2027-01-02T17:00:00Z",
+  "body": [
+   "AS Roma e Frosinone se enfrentam sáb, 2 de jan às 14h00 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Resultado final (1X2)&quot;, a opção &quot;AS Roma vence&quot; aparece com probabilidade média de 65%. A melhor odd encontrada é 1,51 e a margem média das casas fica em 5,8%. Entre as casas, essa odd vai de 1,4 a 1,51. No total de gols, a linha mais comum é 4,5, com 41,7% para mais e 58,3% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 65% não acontece em cerca de 35 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
+  "id": "monza-x-ac-milan-20270102",
+  "eventId": "c56867f3f674ea9250a42bfb53903091",
+  "source": "auto",
+  "sport": "soccer_italy_serie_a",
+  "cat": "Futebol",
+  "title": "Monza x AC Milan: o que as odds dizem",
+  "excerpt": "O mercado dá 54% para &quot;Mais de 2,5 gols&quot;. Veja de onde vem esse número e o que conferir antes de decidir.",
+  "author": "Redação Palpite · análise automatizada",
+  "date": "1 de jan de 2027",
+  "read": "2 min de leitura",
+  "img": "img/posts/fut-europeu-dezembro.jpg",
+  "alt": "Estádio de futebol lotado à noite sob os refletores",
+  "pick": "Mais de 2,5 gols",
+  "market": "Total de gols (over)",
+  "conf": 54,
+  "books": 25,
+  "kickoff": "2027-01-02T19:45:00Z",
+  "body": [
+   "Monza e AC Milan se enfrentam sáb, 2 de jan às 16h45 (horário de Brasília), pelo Serie A - Italy. Esta análise parte das odds de 25 casas de apostas, convertidas em probabilidade e já sem a margem de cada casa. Não há achismo aqui: é uma leitura do que o mercado espera.",
+   "No mercado &quot;Total de gols (over)&quot;, a opção &quot;Mais de 2,5 gols&quot; aparece com probabilidade média de 54%. A melhor odd encontrada é 1,83 e a margem média das casas fica em 5,5%. No total de gols, a linha mais comum é 2,5, com 53,8% para mais e 46,2% para menos.",
+   "O que pode mudar o palpite: as odds se mexem até a bola rolar. Confira escalações e desfalques de última hora e veja se a odd continua compatível com a probabilidade acima. Se a odd cair muito, o que parecia valor deixa de existir.",
+   "Lembre que probabilidade não é garantia: um evento de 54% não acontece em cerca de 46 vezes a cada 100. Esta análise é opinião editorial baseada em dados de mercado. Apenas para maiores de 18 anos; aposte só o que não faz falta."
+  ]
+ },
+ {
   "id": "fut-europeu-dezembro",
   "cat": "Futebol",
   "title": "Futebol europeu em dezembro: por que o calendário apertado derruba os favoritos",
@@ -237,7 +387,32 @@ var UPCOMING = [
   "when": "Sex - 1 jan - 17h00",
   "teams": "Leeds United x Everton",
   "pick": "Mercado: <b>Menos de 2,5 gols</b>"
+ },
+ {
+  "when": "Sáb - 2 jan - 8h30",
+  "teams": "Cagliari x Genoa",
+  "pick": "Mercado: <b>Menos de 2,5 gols</b>"
+ },
+ {
+  "when": "Sáb - 2 jan - 9h30",
+  "teams": "Brighton and Hove Albion x Manchester United",
+  "pick": "Mercado: <b>Menos de 3,5 gols</b>"
+ },
+ {
+  "when": "Sáb - 2 jan - 10h00",
+  "teams": "Rayo Vallecano x Atlético Madrid",
+  "pick": "Mercado: <b>Atlético Madrid vence</b>"
+ },
+ {
+  "when": "Sáb - 2 jan - 11h00",
+  "teams": "Torino x Venezia",
+  "pick": "Mercado: <b>Menos de 2,5 gols</b>"
+ },
+ {
+  "when": "Sáb - 2 jan - 11h00",
+  "teams": "Fiorentina x Lazio",
+  "pick": "Mercado: <b>Mais de 2,5 gols</b>"
  }
 ];
 
-var SITE_UPDATED = "31 de dezembro de 2026";
+var SITE_UPDATED = "1 de janeiro de 2027";

@@ -4,5 +4,35 @@
     "when": "Sex - 1 jan - 17h00",
     "teams": "Leeds United x Everton",
     "pick": "Mercado: <b>Menos de 2,5 gols</b>"
+  },
+  {
+    "kickoff": "2027-01-02T11:30:00Z",
+    "when": "Sáb - 2 jan - 8h30",
+    "teams": "Cagliari x Genoa",
+    "pick": "Mercado: <b>Menos de 2,5 gols</b>"
+  },
+  {
+    "kickoff": "2027-01-02T12:30:00Z",
+    "when": "Sáb - 2 jan - 9h30",
+    "teams": "Brighton and Hove Albion x Manchester United",
+    "pick": "Mercado: <b>Menos de 3,5 gols</b>"
+  },
+  {
+    "kickoff": "2027-01-02T13:00:00Z",
+    "when": "Sáb - 2 jan - 10h00",
+    "teams": "Rayo Vallecano x Atlético Madrid",
+    "pick": "Mercado: <b>Atlético Madrid vence</b>"
+  },
+  {
+    "kickoff": "2027-01-02T14:00:00Z",
+    "when": "Sáb - 2 jan - 11h00",
+    "teams": "Torino x Venezia",
+    "pick": "Mercado: <b>Menos de 2,5 gols</b>"
+  },
+  {
+    "kickoff": "2027-01-02T14:00:00Z",
+    "when": "Sáb - 2 jan - 11h00",
+    "teams": "Fiorentina x Lazio",
+    "pick": "Mercado: <b>Mais de 2,5 gols</b>"
   }
 ]
