@@ -1,11 +1,5 @@
 [
   {
-    "kickoff": "2027-01-01T20:00:00Z",
-    "when": "Sex - 1 jan - 17h00",
-    "teams": "Leeds United x Everton",
-    "pick": "Mercado: <b>Menos de 2,5 gols</b>"
-  },
-  {
     "kickoff": "2027-01-02T11:30:00Z",
     "when": "Sáb - 2 jan - 8h30",
     "teams": "Cagliari x Genoa",
@@ -33,6 +27,12 @@
     "kickoff": "2027-01-02T14:00:00Z",
     "when": "Sáb - 2 jan - 11h00",
     "teams": "Fiorentina x Lazio",
-    "pick": "Mercado: <b>Mais de 2,5 gols</b>"
+    "pick": "Mercado: <b>Menos de 3,5 gols</b>"
+  },
+  {
+    "kickoff": "2027-01-02T15:00:00Z",
+    "when": "Sáb - 2 jan - 12h00",
+    "teams": "Arsenal x Ipswich Town",
+    "pick": "Mercado: <b>Menos de 3,5 gols</b>"
   }
 ]
